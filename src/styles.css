@@ -96,7 +96,7 @@
   --secondary-foreground: oklch(0.985 0.005 250);
   --muted: oklch(0.22 0.06 265);
   --muted-foreground: oklch(0.82 0.03 260);
-  --accent: oklch(0.6 0.21 262);
+  --accent: oklch(0.3 0.09 265);
   --accent-foreground: oklch(0.985 0.005 250);
   --destructive: oklch(0.65 0.22 25);
   --destructive-foreground: oklch(0.985 0.005 250);
@@ -104,10 +104,10 @@
   --input: oklch(1 0 0 / 15%);
   --ring: oklch(0.84 0.165 88);
   --chart-1: oklch(0.84 0.165 88);
-  --chart-2: oklch(0.6 0.21 262);
-  --chart-3: oklch(0.82 0.2 152);
+  --chart-2: oklch(0.3 0.09 265);
+  --chart-3: oklch(0.92 0.15 95);
   --chart-4: oklch(0.72 0.17 65);
-  --chart-5: oklch(0.75 0.14 230);
+  --chart-5: oklch(0.45 0.1 265);
   --sidebar: oklch(0.18 0.065 265);
   --sidebar-foreground: oklch(0.985 0.005 250);
   --sidebar-primary: oklch(0.84 0.165 88);
@@ -121,9 +121,9 @@
   --gold: oklch(0.84 0.165 88);
   --gold-bright: oklch(0.92 0.15 95);
   --gold-deep: oklch(0.72 0.17 65);
-  --electric: oklch(0.6 0.21 262);
-  --electric-bright: oklch(0.75 0.16 245);
-  --success: oklch(0.82 0.2 152);
+  --electric: oklch(0.3 0.09 265);
+  --electric-bright: var(--gold);
+  --success: var(--gold-bright);
   --gradient-gold: linear-gradient(180deg, var(--gold-bright), var(--gold) 45%, var(--gold-deep));
   --gradient-panel: linear-gradient(135deg, oklch(0.2 0.08 265), oklch(0.14 0.05 265) 55%, oklch(0.24 0.12 262));
   --shadow-gold: 0 0 0 1px color-mix(in oklab, var(--gold) 75%, transparent), 0 0 18px -2px color-mix(in oklab, var(--gold) 65%, transparent), inset 0 0 22px -10px color-mix(in oklab, var(--gold) 70%, transparent);
