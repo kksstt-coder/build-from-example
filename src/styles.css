@@ -126,8 +126,8 @@
   --success: oklch(0.82 0.2 152);
   --gradient-gold: linear-gradient(180deg, var(--gold-bright), var(--gold) 45%, var(--gold-deep));
   --gradient-panel: linear-gradient(135deg, oklch(0.2 0.08 265), oklch(0.14 0.05 265) 55%, oklch(0.24 0.12 262));
-  --shadow-gold: 0 0 0 1px color-mix(in oklab, var(--gold) 75%, transparent), 0 0 18px -2px color-mix(in oklab, var(--gold) 65%, transparent), inset 0 0 22px -10px color-mix(in oklab, var(--gold) 70%, transparent);
-  --shadow-electric: 0 0 0 1px color-mix(in oklab, var(--electric-bright) 75%, transparent), 0 0 18px -2px color-mix(in oklab, var(--electric) 80%, transparent), inset 0 0 22px -10px color-mix(in oklab, var(--electric-bright) 70%, transparent);
+  --shadow-gold: 0 0 0 1px color-mix(in oklab, var(--gold) 75%, transparent);
+  --shadow-electric: 0 0 0 1px color-mix(in oklab, var(--electric-bright) 75%, transparent);
   --shadow-button: 0 0 16px -2px color-mix(in oklab, var(--gold) 70%, transparent), inset 0 1px 0 oklch(1 0 0 / 55%);
 }
 
