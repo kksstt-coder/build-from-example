@@ -20,7 +20,6 @@ import diamondArt from "@/assets/plan-diamond.jpg.asset.json";
 import goldArt from "@/assets/plan-gold.jpg.asset.json";
 import royalArt from "@/assets/plan-royal.jpg.asset.json";
 import giftArt from "@/assets/reward-gift.jpg.asset.json";
-import { BrandLogo } from "@/components/BrandLogo";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -93,9 +92,6 @@ function Index() {
     <div className="min-h-screen bg-background">
       <div className="page-backdrop min-h-screen">
         <main className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-4 pt-4 pb-8 sm:gap-5 sm:px-6">
-          <header>
-            <BrandLogo />
-          </header>
           <Hero />
           <Portfolio />
           <Plans />
